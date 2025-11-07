@@ -1,0 +1,35 @@
+{
+  "info": {
+    "name": "Restaurant Orders API",
+    "_postman_id": "abc123",
+    "description": "Coleção de testes da API de Pedidos de Restaurante",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Listar pedidos",
+      "request": {
+        "method": "GET",
+        "header": [
+          { "key": "x-api-key", "value": "SECRET_KEY_123" }
+        ],
+        "url": { "raw": "http://127.0.0.1:8000/orders", "protocol": "http", "host": ["127.0.0.1"], "port": "8000", "path": ["orders"] }
+      }
+    },
+    {
+      "name": "Criar pedido",
+      "request": {
+        "method": "POST",
+        "header": [
+          { "key": "Content-Type", "value": "application/json" },
+          { "key": "x-api-key", "value": "SECRET_KEY_123" }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"item\":\"Coca-Cola\",\"quantity\":2}"
+        },
+        "url": { "raw": "http://127.0.0.1:8000/orders", "protocol": "http", "host": ["127.0.0.1"], "port": "8000", "path": ["orders"] }
+      }
+    }
+  ]
+}
